@@ -16,5 +16,5 @@ A frameless desktop application that wraps an Excel workbook-splitting engine in
 ## Setup & Packaging
 - **Dependencies:** `pywebview`, `customtkinter`, `openpyxl`, `pillow`, `pyinstaller`[cite: 3]
 - **Run from source:**
-  ```bash
- py -3.15 -m PyInstaller --onefile --windowed --collect-all customtkinter Splitter_V8_0_Glass.py
+  ```bash py -3.15 -m PyInstaller --onefile --windowed --collect-all customtkinter Splitter_V8_0_Glass.py
+ 
